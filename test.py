@@ -8,3 +8,4 @@ def xyz():
     return "txt"
 
 print(xyz())
+print("salida")
